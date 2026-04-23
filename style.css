@@ -1,0 +1,268 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+a{
+    text-decoration: none;
+}
+.navbar{
+    display: flex;
+    justify-content: space-around;
+}
+
+.navbar img{
+    padding-right: 170px;
+}
+.navbar ul{
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+}
+
+.navbar li{
+    list-style: none;
+    display: inline;
+    padding: 20px;
+}
+
+.navbar ul li a,button{
+    text-transform: uppercase;
+    color: gray;
+}
+
+.navbar ul button a{
+    color: black;
+}
+
+.navbar ul button{
+    padding:10px;
+}
+
+.herosection{
+    display: flex;
+    background-color: hsl(266, 39%, 16%);
+    padding: 80px 150px;
+    margin-bottom: 40px;
+    height: 80vh;
+}
+
+.herosection .herotext{
+    color: white;
+}
+
+.herotext h1{
+    width: 65%;   
+    font-size:50px;
+}
+
+.herotext p{
+    width: 85%;
+    line-height:1.5;
+    margin: 20px 0;
+}
+.herotext img{
+    width: 400px;
+    height: 500px;
+}
+
+.herotext hr{
+   width: 20%;
+   margin-bottom: 40px;
+}
+
+.herotext button{
+    padding: 12px 20px;
+    background-color:hsl(266, 39%, 16%) ;
+}
+
+.herotext button a{
+    color: white;
+}
+
+  .mainpage{
+    margin-top: 100px;
+    margin-left: 170px;
+    margin-right: 170px;
+  }
+
+  .mainpage hr{
+    width: 130px;
+    margin-bottom: 10px;
+  }
+
+
+.mainpage h1{
+    margin-top: 10px;
+}
+
+main{
+    display: flex;
+    margin-top: 50px;
+    margin-left: 170px;
+    margin-right: 170px;
+    margin-bottom: 100px;
+    gap: 40px;
+    line-height: 1.5;
+}
+
+main div h2{
+   margin-top: 10px;
+   margin-bottom: 10px;
+}
+
+main div p{
+    width: 105%;
+}
+
+.advert{
+  background-color: ghostwhite;
+}
+
+
+ .advert1{
+    display: flex;
+    justify-content: space-around;
+    background-color: hsl(266, 39%, 16%) ;
+    color: white;
+    margin-bottom: 40px;
+    padding: 50px;
+    margin-left: 160px;
+    margin-right: 160px;
+ }
+
+ .advert1 h1 {
+    width:33%;
+ }
+
+ .advert1 button{
+    background-color:hsl(266, 39%, 16%) ;
+    color: white;
+    margin: 10px;
+    padding: 10px;
+ }
+
+ .advert1 button a{
+    color: white;
+ }
+
+ .advert3{
+    display: flex;
+    justify-content: space-between;
+    margin-left: 100px;
+    margin-right: 100px;
+    margin-bottom: 50px;
+    margin-top: 200px;
+ }
+
+ .advert3 ul li{
+    display: inline;
+    padding: 10px;
+ }
+
+ footer{
+    display: flex;
+    justify-content: space-between;
+    margin-left: 100px;
+    margin-right: 300px;
+    margin-bottom: 50px;
+ }
+
+ footer div li{
+    list-style-type: none;
+    line-height: 1.5;
+ }
+footer div p{
+    margin-top: 20px;
+    margin-bottom: 20px;
+    color: gray;
+}
+
+footer div li a{
+    color: black;
+}
+@media (max-width: 768px){
+  .navbar ul li {
+    display: none;
+    }
+    .herosection {
+        flex-direction: column-reverse;
+        padding: 0;
+        height:100vh;
+ }
+  .herotext h1{
+     width: 100%;
+  }
+
+  .herotext p{
+    width: 100%;
+  }
+  .herosection img{
+    width: 470px;
+    height: 360px;
+  }
+
+  .page2{
+    padding: 0;
+  }
+  main{
+    flex-direction: column;
+    margin: 0;
+  }
+
+   .mainpage{
+     width: 100%;
+     margin-left: 100px;
+   }
+
+  .sec1{
+    margin:30px;
+    text-align: center; 
+    justify-content: center;
+    align-items: center;
+  }
+
+    .advert{
+      padding-bottom: 60px;
+    }
+
+
+  .advert1{
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    flex-direction: column;
+    margin: 40px;
+  }
+   
+
+  .advert1 h1{
+    width: 78%;
+  }
+  .advert3{
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding-top: 70px;
+    margin-top: 1px;
+  }
+
+
+  .advert3 img{
+    margin-bottom: 20px;
+  }
+  footer{
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    margin: 30px;
+  }
+  
+  }
+
+
+
+
+
